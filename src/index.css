@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-grotesk: "Space Grotesk", sans-serif;
+    --font-syne: "Syne", sans-serif;
+    --font-jetbrains: "JetBrains Mono", monospace;
+}
+
+:root {
+    --Primary-color: #39FF14;
+    --Secondary-color: #BC13FE;
+    --Tertiary-color: #FF007F;
+    --Neutral-color: #0D0D12;
+    --border-color: linear-gradient(90deg, #39FF14, #BC13FE, #FF007F);
+    --shadow-color: rgba(34, 211, 238, 0.15);
+    --box-color:#333;
+}
+
+.border-gradient {
+    background: var(--border-color);
+    border-radius: 4px;
+    padding: 2px;
+}
+
+
+.block {
+    border: 1px solid var(--box-color);
+}
+
+.game-board {
+
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(40px, 1fr));
+
+}
